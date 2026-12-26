@@ -1,0 +1,41 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+[hidden] { display: none !important; }
+body {
+  font-family: ui-rounded, "SF Pro Rounded", "Nunito", "Segoe UI", system-ui, sans-serif;
+  background: linear-gradient(160deg, #ffe27a, #ff9ec4 50%, #8fd3ff);
+  color: #2b1d4e; min-height: 100vh; min-height: 100dvh;
+  display: flex; justify-content: center;
+  user-select: none; -webkit-user-select: none;
+}
+main { width: 100%; max-width: 460px; padding: 12px; display: flex; flex-direction: column; }
+h1 { font-size: 2.4rem; text-align: center; margin-top: 16px; }
+.sub { text-align: center; margin: 4px 0 20px; }
+button {
+  font: inherit; font-weight: 800; border: 0; border-radius: 16px; cursor: pointer;
+  background: #6c3df4; color: #fff; padding: 12px 22px; box-shadow: 0 4px 0 #3f1fa8;
+}
+button:active { transform: translateY(3px); box-shadow: 0 1px 0 #3f1fa8; }
+button:focus-visible { outline: 3px solid #2b1d4e; outline-offset: 2px; }
+button.ghost { background: #fff; color: #2b1d4e; box-shadow: 0 4px 0 #0002; }
+#filters { display: flex; gap: 8px; justify-content: center; margin-bottom: 14px; }
+#filters button { padding: 8px 14px; }
+#filters button[aria-pressed="false"] { background: #fff; color: #2b1d4e; box-shadow: 0 4px 0 #0002; }
+#cards { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.card { display: block; width: 100%; text-align: left; background: #fff; color: #2b1d4e; padding: 12px; box-shadow: 0 6px 0 #0002; }
+.card strong { display: block; font-size: 1.1rem; }
+.card span { display: block; font-weight: 500; font-size: .85rem; margin: 4px 0 8px; }
+.card em { font-style: normal; color: #6c3df4; }
+#mute { display: block; margin: 20px auto; }
+#hud { display: flex; gap: 8px; align-items: center; justify-content: space-between; }
+#hud div { text-align: center; min-width: 70px; }
+#hud small { display: block; font-size: .7rem; font-weight: 700; text-transform: uppercase; }
+#hud b { font-size: 1.4rem; font-variant-numeric: tabular-nums; }
+#hud button { padding: 8px 12px; }
+#bar { height: 8px; background: #fff8; border-radius: 8px; margin: 8px 0; overflow: hidden; }
+#fill { display: block; height: 100%; background: #6c3df4; width: 100%; }
+#stage { position: relative; margin: 0 auto; }
+canvas { display: block; border-radius: 20px; background: #fff; touch-action: none; }
+#overlay { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; background: #2b1d4e99; border-radius: 20px; }
+.panel { background: #fff; border-radius: 20px; padding: 22px; margin: 16px; text-align: center; }
+.panel p { margin: 10px 0 18px; white-space: pre-line; }
+.panel button { margin: 4px; }

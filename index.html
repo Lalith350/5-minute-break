@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Five Minute Fun</title>
+<meta name="claude:search" content="Seventeen solo arcade and puzzle games, each a five-minute score run: Bubble Burst (bubble shooter), Hoop Hero (basketball), Beat Bugs (rhythm), Sky Stack (tower stacking), Pin Party (bowling), Block Nest (block puzzle), Putt Pals (mini golf), Hop Home (road and river crossing), Merge Meadow (merge puzzle), Goo Keep (low-poly first-person maze shooter), Comet Squadron (low-poly space shooter), Turbo Critters (low-poly 3D kart racer), Snow Slide (sledding), Sky Rings (flying), Blob Chain (link matching shapes), Berry Trail (snake style) and Brick Party (brick breaker). Play by touch, mouse or keyboard in a bright, colorful design.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <section id="menu">
+    <h1>Five Minute Fun</h1>
+    <p class="sub">Seventeen games. Five minutes each. Beat your best.</p>
+    <nav id="filters" aria-label="Game type"></nav>
+    <div id="cards"></div>
+    <button id="mute" class="ghost" type="button"></button>
+  </section>
+
+  <section id="game" hidden>
+    <header id="hud">
+      <button id="back" class="ghost" type="button" aria-label="Back to menu">&#8592;</button>
+      <div><small>Time</small><b id="time">5:00</b></div>
+      <div><small>Score</small><b id="score">0</b></div>
+      <div><small>Best</small><b id="best">0</b></div>
+      <button id="pause" class="ghost" type="button" aria-label="Pause">&#10074;&#10074;</button>
+    </header>
+    <div id="bar"><i id="fill"></i></div>
+    <div id="stage">
+      <canvas id="canvas"></canvas>
+      <div id="overlay">
+        <div class="panel">
+          <h2 id="ov-title"></h2>
+          <p id="ov-text"></p>
+          <button id="ov-go" type="button"></button>
+          <button id="ov-menu" class="ghost" type="button">Menu</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<script src="js/core.js"></script>
+<script src="js/lowpoly.js"></script>
+<script src="js/goo.js"></script>
+<script src="js/comet.js"></script>
+<script src="js/kart.js"></script>
+<script src="js/sled.js"></script>
+<script src="js/sky.js"></script>
+<script src="js/putt.js"></script>
+<script src="js/hop.js"></script>
+<script src="js/merge.js"></script>
+<script src="js/stack.js"></script>
+<script src="js/bowl.js"></script>
+<script src="js/blocks.js"></script>
+<script src="js/bubble.js"></script>
+<script src="js/hoop.js"></script>
+<script src="js/beat.js"></script>
+<script src="js/chain.js"></script>
+<script src="js/trail.js"></script>
+<script src="js/bounce.js"></script>
+<script>Arcade.start();</script>
+</body>
+</html>
